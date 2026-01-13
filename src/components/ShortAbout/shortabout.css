@@ -1,0 +1,93 @@
+.short-about {
+  padding: 6rem 0;
+}
+
+.short-about__grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+/* Texto */
+.short-about__text {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.short-about__eyebrow {
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+
+.short-about__text h2 {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  line-height: 1.2;
+}
+
+.short-about__text p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+/* Skills */
+.short-about__skills {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.2rem;
+}
+
+.skill-card {
+  padding: 1.2rem 1.5rem;
+  border-radius: 12px;
+  background: var(--surface);
+  text-align: center;
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-4px);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.short-about__actions {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.short-about__link {
+  text-decoration: none;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--primary);
+  transition: opacity 0.2s ease;
+}
+
+.short-about__link:hover {
+  color: var(--muted);
+}
+
+.short-about__text.muted {
+  color: var(--muted);
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .short-about__grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .short-about__skills {
+    grid-template-columns: 1fr 1fr;
+  }
+}

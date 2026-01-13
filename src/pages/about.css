@@ -1,0 +1,30 @@
+.about {
+  padding: 4rem;
+}
+
+.about__header {
+  max-width: 600px;
+  margin: 0 auto 4rem;
+  text-align: center;
+}
+
+.about__header h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  letter-spacing: 0.2em;
+}
+
+.about__header p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.about__content {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1rem;
+  line-height: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}

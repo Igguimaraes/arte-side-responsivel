@@ -1,70 +1,123 @@
-# Getting Started with Create React App
+# npm install / npm start, para testar.
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# Arte Sider — Visual Portfolio
 
-## Available Scripts
+Arte Sider é um projeto de portfólio frontend com foco em **visual exploration**, **layout structure** e **component-based architecture**.  
+O projeto foi desenvolvido para treinar padrões modernos de React, design responsivo e composição de interfaces limpas.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🎯 Objetivo do Projeto
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Praticar **React fundamentals** em um contexto real
+- Evoluir habilidades de **CSS (Flexbox, Grid, responsive layouts)**
+- Aplicar **component architecture** e reutilização de componentes
+- Implementar **routing** e páginas dinâmicas
+- Construir um portfólio visual consistente, simples e escalável
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🧩 Funcionalidades (Features)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Layout responsivo (**mobile, tablet e desktop**)
+- Gallery com grid dinâmico de projetos
+- Páginas individuais de projeto usando **dynamic routes (`/project/:id`)**
+- Menu de navegação adaptado para dispositivos móveis
+- Estrutura modular e escalável de componentes
+- Hierarquia visual clara e espaçamento consistente
+- Comportamento otimizado de imagens por breakpoint
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🛠️ Tecnologias Utilizadas
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- **React** (Create React App)
+- **React Router DOM**
+- **JavaScript (ES6+)**
+- **CSS3**
+  - Flexbox
+  - CSS Grid
+  - Media Queries
+  - Transitions & hover effects
+- **HTML5 (semantic structure)**
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## 🗂️ Estrutura do Projeto
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+src/
+├─ components/
+│ ├─ Header/
+│ ├─ Footer/
+│ ├─ Hero/
+│ ├─ ShortAbout/
+│ ├─ ProjectCard/
+│ ├─ ProjectsGrid/
+│
+├─ pages/
+│ ├─ Home.jsx
+│ ├─ Gallery.jsx
+│ ├─ Project.jsx
+│ ├─ About.jsx
+│ ├─ Contact.jsx
+│
+├─ data/
+│ └─ project.js
+│
+├─ styles/
+└─ App.jsx
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+yaml
+Copiar código
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 🧠 Decisões Arquiteturais
 
-## Learn More
+- Separação clara de responsabilidades entre **pages** e **components**
+- Renderização orientada a dados (**data-driven rendering**)
+- Abordagem **responsive-first**
+- Baixo acoplamento e fácil manutenção
+- Estrutura de rotas preparada para expansão futura
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 📱 Estratégia de Responsividade
 
-### Code Splitting
+- Comportamento adaptativo de imagens
+  - `cover` em desktop
+  - `contain` em mobile
+- Grid responsivo por breakpoint
+  - 1 coluna (mobile)
+  - 2 colunas (tablet)
+  - 4 colunas (desktop)
+- Controle de overflow e leitura confortável em telas menores
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
+## 👤 Autor
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Desenvolvido por **Igor Guimarães**
 
-### Making a Progressive Web App
+- 🔗 LinkedIn  
+  https://www.linkedin.com/in/igor-guimaraes-543927391
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+- 💻 GitHub  
+  https://github.com/Igguimaraes
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 📌 Observações
 
-### Deployment
+Este projeto foi desenvolvido como **portfólio autoral**, com foco em clareza visual, estrutura e boas práticas, evitando o uso de bibliotecas de UI prontas.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Possíveis evoluções futuras:
 
-### `npm run build` fails to minify
+- Page transitions
+- Filtros e categorias de projetos
+- Melhorias de acessibilidade
+- Otimizações de performance
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+© 2026 — Igor Guimarães. Todos os direitos reservados.
